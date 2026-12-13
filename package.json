@@ -1,9 +1,9 @@
 {
   "name": "w-ipproxy",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "main": "dist/w-ipproxy.umd.js",
   "dependencies": {
-    "@hapi/hapi": "^21.4.10",
+    "@hapi/hapi": "^21.4.14",
     "axios": "^1.22.0",
     "wsemi": "^1.9.49"
   },
